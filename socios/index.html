@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Next Vitaly · Socios distribuidores</title>
+<title>Next Vitaly · Distribuidores independientes</title>
 <meta name="description" content="Conozca el modelo de distribución independiente de tecnología transdérmica de Next Vitaly en Colombia y Latinoamérica.">
 <meta name="theme-color" content="#12332C">
 <link rel="canonical" href="https://nextvitaly.com/socios/">
 <meta property="og:url" content="https://nextvitaly.com/socios/">
-<meta property="og:title" content="Next Vitaly · Buscamos socios distribuidores">
+<meta property="og:title" content="Next Vitaly · Buscamos distribuidores">
 <meta property="og:description" content="Video de 3 minutos: el modelo comercial, el respaldo y cómo empezar con acompañamiento paso a paso.">
 <meta property="og:image" content="https://nextvitaly.com/socios/assets/poster-horizontal.jpg">
 <link rel="icon" href="assets/nv-simbolo-marfil.svg">
@@ -122,7 +122,7 @@ footer img{height:22px;opacity:.85;margin-bottom:10px}
       </button>
     </div>
 
-    <a class="cta" href="#aplicar" id="ctaTop">Aplicar como socio →</a>
+    <a class="cta" href="#aplicar" id="ctaTop">Aplicar como distribuidor →</a>
     <div class="hint">4 preguntas rápidas · menos de 1 minuto</div>
   </div>
 </header>
@@ -159,7 +159,7 @@ footer img{height:22px;opacity:.85;margin-bottom:10px}
 
   <section id="aplicar">
     <div class="wrap">
-      <h2>Aplique como <em>socio</em></h2>
+      <h2>Aplique como <em>distribuidor</em></h2>
       <form class="form" id="form" novalidate onsubmit="return false">
         <div class="prog"><i id="bar"></i></div>
 
@@ -265,7 +265,7 @@ footer img{height:22px;opacity:.85;margin-bottom:10px}
   </div>
 </footer>
 
-<div class="sticky" id="sticky"><a class="cta" href="#aplicar">Aplicar como socio →</a></div>
+<div class="sticky" id="sticky"><a class="cta" href="#aplicar">Aplicar como distribuidor →</a></div>
 
 <script>
 /* ====== CONFIGURACIÓN (lo único que hay que editar) ====== */
@@ -352,7 +352,7 @@ document.getElementById('enviar').addEventListener('click', () => {
     catch (e) { fetch(CONFIG.SHEET_URL, {method: 'POST', mode: 'no-cors', body}); }
   }
   if (calificado) {
-    track('Lead', {content_name: 'Socio distribuidor', status: status});
+    track('Lead', {content_name: 'Distribuidor', status: status});
     const msg = `Hola Jez, acabo de ver el video sobre la distribución de dispositivos transdérmicos con Next Vitaly. Soy ${nombre}. ` +
       `${lead.perfil}, tengo ${lead.horas.toLowerCase()} y ${lead.inversion.toLowerCase()}. ` +
       `Me gustaría agendar la videollamada de 15 minutos para ${lead.llamada}.`;

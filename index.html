@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Next Vitaly · Tecnología transdérmica</title>
-<meta name="description" content="Dispositivos transdérmicos que se aplican sobre la piel, sin pastillas. Conózcalos y elija cómo empezar: como cliente o como socio.">
+<meta name="description" content="Dispositivos transdérmicos que se aplican sobre la piel, sin pastillas. Conózcalos y elija cómo empezar: como cliente o como distribuidor.">
 <meta name="theme-color" content="#12332C">
 <link rel="icon" href="assets/icono.svg">
 <link rel="canonical" href="https://nextvitaly.com/">
@@ -90,7 +90,7 @@ nav .links a.btn{padding:12px 20px;color:#12332C}
 .play span{font-size:14px;font-weight:700;background:rgba(6,30,35,.7);padding:6px 14px;border-radius:99px}
 .play:focus-visible{outline:3px solid #EEEADE;outline-offset:-6px}
 section[id]{scroll-margin-top:64px}
-@media (max-width:759px){.mbox img{flex-basis:100%;min-height:0;height:200px;object-position:50% 30%}.mbody{padding:20px}nav{flex-wrap:nowrap;padding-top:12px;padding-bottom:12px}nav .links{flex-wrap:nowrap;gap:14px;font-size:13px}nav .links a.btn{display:none}.op{padding-top:40px}.op .box{padding:40px 20px}.op h2{font-size:34px}}
+@media (max-width:759px){.mbox img{flex-basis:100%;min-height:0;height:200px;object-position:50% 30%}.mbody{padding:20px}.mcta{margin:0 -20px -20px;padding:12px 20px 16px}nav{flex-wrap:nowrap;padding-top:12px;padding-bottom:12px}nav .links{flex-wrap:nowrap;gap:14px;font-size:13px}nav .links a.btn{display:none}.op{padding-top:40px}.op .box{padding:40px 20px}.op h2{font-size:34px}}
 footer{background:#12332C;color:#B9B4A4;font-size:12px;line-height:1.6}
 footer .wrap{padding-top:32px;padding-bottom:32px}
 .wa{position:fixed;right:24px;bottom:24px;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.25);z-index:9}
@@ -98,12 +98,28 @@ footer .wrap{padding-top:32px;padding-bottom:32px}
 .modal.on{display:flex}
 .mbox{background:#F5F0E6;border-radius:26px;width:100%;max-width:760px;max-height:92vh;overflow:auto;display:flex;flex-wrap:wrap}
 .mbox img{flex:1 1 260px;min-width:0;min-height:300px;max-height:460px;object-fit:cover}
+
 .mbody{flex:1 1 320px;padding:28px;display:flex;flex-direction:column;gap:14px}
 .x{border:0;background:#EEEADE;border-radius:50%;width:44px;height:44px;font-size:20px;cursor:pointer}
 .prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .pr{border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:4px}
 .pr small{font-size:12px}
 .mbody .btn{text-align:center;padding:15px}
+.ficha{display:flex;flex-direction:column;gap:16px;font-size:15px;line-height:1.55;color:#33453D}
+.ficha p,.ficha ul{margin:0}.ficha ul{padding-left:18px;display:flex;flex-direction:column;gap:5px}
+.ficha h3{margin:0 0 6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8A6440}
+.comp{display:flex;flex-wrap:wrap;gap:6px}.comp span{background:#EEEADE;color:#12332C;border-radius:99px;padding:5px 12px;font-size:13px;font-weight:500}
+.datos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ojo{font-size:13px;color:#5B6A62;border-left:3px solid #B88A5E;padding-left:12px}
+.mlinks{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px;font-weight:600}.mlinks a{padding:8px 0}
+.mcta{position:sticky;bottom:0;margin:0 -28px -28px;padding:14px 28px 18px;background:#F5F0E6;border-top:1px solid #DDD6C4;display:flex;flex-direction:column;gap:6px;text-align:center}
+.mcta small{color:#5B6A62}
+.mbody>*{flex-shrink:0}
+.mhead{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;z-index:1;background:#F5F0E6;margin:-28px -28px -8px;padding:16px 28px 8px}
+@media (min-width:760px){.mbox{max-width:960px;height:min(92vh,760px);flex-wrap:nowrap;overflow:hidden}.mbox img{flex:0 0 42%;height:100%;max-height:none;object-position:50% 25%}.mbody{overflow:auto;padding:0 28px}.mhead{margin:0 -28px -8px}.mcta{margin:0 -28px}}
+@media (max-width:759px){.mbox img{flex:0 0 100%;min-height:0;height:210px;object-position:50% 22%}.mbody{padding:20px;flex-basis:100%}.mhead{margin:-20px -20px -8px;padding:12px 20px 8px}.mcta{margin:0 -20px -20px;padding:12px 20px 14px}.mbody .mcta .btn{padding:15px 8px;font-size:15px}.pr{padding:14px 12px}.pr strong{overflow-wrap:anywhere}.pr strong[style*="17px"]{font-size:14px!important}
+nav .links a{white-space:nowrap}nav{gap:10px}nav .links{gap:12px;font-size:12.5px}}
+@media (max-width:389px){nav .links a[href="#tecnologia"]{display:none}}
 @media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 </style>
 </head>
@@ -111,7 +127,7 @@ footer .wrap{padding-top:32px;padding-bottom:32px}
 <header><nav class="wrap">
 <img src="assets/logo.svg" alt="Next Vitaly" style="height:34px">
 <div class="links">
-<a href="#productos">Productos</a><a href="#tecnologia">Tecnología</a><a href="#socios">Sea socio</a>
+<a href="#productos">Productos</a><a href="#tecnologia">Tecnología</a><a href="#socios">Sea distribuidor</a>
 <a class="btn btn-gold" href="https://wa.me/573206617954">Escríbanos</a>
 </div>
 </nav></header>
@@ -120,8 +136,8 @@ footer .wrap{padding-top:32px;padding-bottom:32px}
 <div class="txt">
 <span class="eyebrow" style="color:#B88A5E">Tecnología transdérmica · Colombia y Latam</span>
 <h1>El bienestar también <em class="g">evoluciona</em></h1>
-<p>Dispositivos transdérmicos que se aplican sobre la piel, sin pastillas. Conózcalos, compárelos y elija cómo quiere empezar: como cliente o como socio.</p>
-<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-gold" href="#productos">Ver productos</a><a class="btn btn-line" href="#socios">Quiero ser socio</a></div>
+<p>Dispositivos transdérmicos que se aplican sobre la piel, sin pastillas. Conózcalos, compárelos y elija cómo quiere empezar: como cliente o como distribuidor.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-gold" href="#productos">Ver productos</a><a class="btn btn-line" href="#socios">Quiero ser distribuidor</a></div>
 </div>
 <div class="pic"><img src="assets/hero.jpg" alt="Hombre con los brazos abiertos frente al mar al amanecer">
 <div class="chip"><span style="font-size:12px;color:#6B6A5E">Sin pastillas</span><strong>Se aplica sobre la piel</strong></div></div>
@@ -137,7 +153,7 @@ footer .wrap{padding-top:32px;padding-bottom:32px}
 <section id="productos" class="wrap">
 <div class="phead">
 <div style="display:flex;flex-direction:column;gap:8px"><span class="eyebrow" style="color:#8A6440">Portafolio</span><h2>Elija su <em class="d">dispositivo</em></h2></div>
-<p style="margin:0;font-size:15px;color:#4A5A52;max-width:360px">Toque un producto para ver su precio y pedirlo por WhatsApp.</p>
+<p style="margin:0;font-size:15px;color:#4A5A52;max-width:360px">Toque un producto para conocer sus componentes, beneficios, presentación y precio.</p>
 </div>
 <div class="grid" id="grid"></div>
 </section>
@@ -161,7 +177,7 @@ footer .wrap{padding-top:32px;padding-bottom:32px}
 <section id="socios" class="wrap op"><div class="box">
 <div class="t">
 <span class="eyebrow" style="color:#B88A5E">Oportunidad</span>
-<h2>Construya su plan B con <em class="g">precio socio</em></h2>
+<h2>Construya su plan B con <em class="g">precio de distribuidor</em></h2>
 <p style="margin:0;font-size:16px;line-height:1.6;color:#D9D3C2">Arranque desde USD 300, con capacitación, material para redes y acompañamiento. Vea el video de 3 minutos y responda 4 preguntas.</p>
 </div>
 <div class="vslbox">
@@ -181,15 +197,16 @@ footer .wrap{padding-top:32px;padding-bottom:32px}
 <div class="mbox">
 <img id="mimg" src="" alt="">
 <div class="mbody">
-<div style="display:flex;justify-content:space-between;gap:12px"><strong id="mname" style="font-size:22px"></strong><button class="x" id="mclose" aria-label="Cerrar">×</button></div>
+<div class="mhead"><strong id="mname" style="font-size:22px"></strong><button class="x" id="mclose" aria-label="Cerrar">×</button></div>
 <span id="mline" style="font-size:14px;color:#5B6A62"></span>
+<div id="mficha" class="ficha"></div>
 <div class="prices">
 <div class="pr" style="background:#fff"><small style="color:#5B6A62">Precio público</small><strong id="mpub" style="font-size:22px"></strong><small id="mpubp" style="color:#5B6A62"></small></div>
-<div class="pr" style="background:#12332C;color:#EEEADE"><small style="color:#D9A878">Precio socio</small><strong style="font-size:17px;line-height:1.3">Los socios compran a menor precio</strong><small style="color:#D9D3C2">Se lo contamos en un video de 3 minutos</small></div>
+<div class="pr" style="background:#12332C;color:#EEEADE"><small style="color:#D9A878">Precio de distribuidor</small><strong style="font-size:17px;line-height:1.3">Los distribuidores compran a menor precio</strong><small style="color:#D9D3C2">Se lo contamos en un video de 3 minutos</small></div>
 </div>
 <small style="color:#5B6A62">Valores aproximados en pesos: los compramos en dólares y cambian con la tasa del día.</small>
-<a class="btn btn-dark" id="mbuy" href="https://wa.me/573206617954">Comprar a precio público</a>
-<a class="btn btn-gold" data-landing="" href="/socios/">Conozca el precio socio →</a>
+<div class="mlinks"><a id="mbuy" href="https://wa.me/573206617954">Comprar a precio público</a><a data-landing="" href="/socios/">Conozca el precio de distribuidor →</a></div>
+<div class="mcta"><a class="btn btn-dark" id="mase" href="https://wa.me/573206617954">Quiero mi asesoría personalizada</a><small>Le ayudamos por WhatsApp a elegir el que va con usted.</small></div>
 </div>
 </div>
 </div>
@@ -200,14 +217,76 @@ const PRODUCTOS = [
   ['Melatonin Plus','Melatonina para su rutina de descanso','melatonin',15000,300000,24],
   ['PNG','Bienestar para su día activo','png',25000,500000,25],
   ['Slim Style','Acompaña su rutina de bienestar','slim',15000,300000,30],
-  ['B12 Plus','Vitaminas B1, B3, B12, ácido fólico, E y C','b12',15000,300000,30],
-  ['Omevia','Omega-3, coenzima Q10 y DHEA','omevia',15000,300000,27],
+  ['B12 Plus','Vitaminas del complejo B, C, D y E','b12',15000,300000,30],
+  ['Omevia','Omega-3, coenzima Q10 y DHEA','omevia',15000,300000,26],
   ['Dekamin','Vitaminas D3, K2, C y magnesio','dekamin',15000,300000,24],
   ['Collagen','Colágeno hidrolizado, queratina y Q10','collagen',25000,500000,27],
   ['GlutaNAD+ Boost','Precursor de NAD+ y glutatión','glutanad',25000,500000,30],
   ['Night Ladies','Cuidado femenino','ladies',25000,500000,27],
   ['Night Gentleman','Cuidado masculino','gentleman',25000,500000,27]
 ];
+// Ficha de cada producto (componentes, uso y presentación: catálogo oficial de One More).
+// Textos de bienestar: sin promesas de curación, tratamiento ni pérdida de peso.
+const DIA = 'Uno cada 24 horas, sobre piel limpia, seca y sin vello.';
+const FICHAS = {
+  melatonin: {que: 'Un dispositivo transdérmico para acompañar su rutina de la noche.',
+    para: ['Le cuesta desconectarse al final del día.', 'Quiere una rutina de descanso más ordenada.', 'Prefiere no tomar pastillas antes de acostarse.'],
+    comp: ['Melatonina (4,4 mg)', 'Aceite esencial de lavanda', 'Aceite esencial de rosas'],
+    ben: ['La melatonina es la hormona que el cuerpo produce para regular el ciclo de sueño y vigilia.', 'La lavanda se usa tradicionalmente por su aroma relajante.', 'Se aplica y listo: sin agua ni pastillas.'],
+    uso: 'Uno por noche, 30 minutos antes de dormir. Déjelo mínimo 8 horas.', ojo: 'Puede dar sueño: no conduzca ni maneje maquinaria después de aplicarlo.'},
+  png: {que: 'Un dispositivo transdérmico para acompañar a las personas que no paran.',
+    para: ['Tiene jornadas largas, de pie o en movimiento.', 'Termina el día con el cuerpo cansado.', 'Hace ejercicio y quiere sumar algo práctico a su rutina.'],
+    comp: ['Ginseng rojo coreano', 'Glucosamina', 'Iones de plata', 'Saponinas', 'Germanio orgánico'],
+    ben: ['El ginseng rojo se usa tradicionalmente para la energía y la vitalidad.', 'La glucosamina es un componente natural del cartílago.', 'Un solo dispositivo dura 48 horas.'],
+    uso: 'Uno cada 48 horas, en una zona lisa, limpia, seca y sin vello.'},
+  slim: {que: 'Un dispositivo transdérmico para acompañar sus hábitos de alimentación y movimiento.',
+    para: ['Está retomando hábitos saludables y busca constancia.', 'Quiere acompañar su alimentación y su ejercicio.', 'Prefiere algo práctico, sin polvos ni batidos.'],
+    comp: ['Espirulina', 'Palmitoil tripéptido', 'L-carnitina', 'Jengibre', 'Té verde', 'Guaraná', 'Garcinia cambogia'],
+    ben: ['La L-carnitina participa en el transporte de las grasas que el cuerpo usa como energía.', 'El té verde es fuente natural de antioxidantes.', 'El guaraná es fuente natural de cafeína.'],
+    uso: DIA + ' No es resistente al agua.', ojo: 'Contiene guaraná (cafeína). No reemplaza una alimentación balanceada ni el ejercicio.'},
+  b12: {que: 'Un dispositivo transdérmico con vitaminas para sus días de más exigencia.',
+    para: ['Tiene días de mucho trabajo o estudio.', 'Siente que la energía no le rinde.', 'Se le olvida tomar las vitaminas.'],
+    comp: ['Vitamina B1', 'Vitamina B3', 'Vitamina B12', 'Ácido fólico', 'Vitamina C', 'Vitamina D', 'Vitamina E'],
+    ben: ['Las vitaminas B1, B3 y B12 participan en la producción normal de energía.', 'La B12 participa en el funcionamiento normal del sistema nervioso.', 'Las vitaminas C y E son antioxidantes.'],
+    uso: DIA},
+  omevia: {que: 'Un dispositivo transdérmico para acompañar el bienestar de los adultos activos.',
+    para: ['Quiere cuidarse mejor con el paso de los años.', 'Busca mantenerse activo y con vitalidad.', 'No le gustan las cápsulas de omega-3.'],
+    comp: ['Omega-3', 'Coenzima Q10', 'DHEA', 'Pregnenolona'],
+    ben: ['Los omega-3 son grasas esenciales: el cuerpo no las fabrica en cantidad suficiente.', 'La coenzima Q10 participa en la producción de energía de las células.', 'Sin el sabor ni el tamaño de las cápsulas.'],
+    uso: DIA, ojo: 'Contiene DHEA y pregnenolona, que son precursores de hormonas. Es solo para adultos: si tiene o ha tenido una condición hormonal, consulte primero con su médico.'},
+  dekamin: {que: 'Un dispositivo transdérmico con vitaminas y magnesio para todos los días.',
+    para: ['Pasa mucho tiempo bajo techo y recibe poco sol.', 'Quiere sumar vitaminas a su rutina diaria.', 'Busca algo fácil de mantener todos los días.'],
+    comp: ['Vitamina D3', 'Vitamina K2', 'Vitamina C', 'Magnesio'],
+    ben: ['Las vitaminas D y K participan en el mantenimiento normal de los huesos.', 'Las vitaminas C y D participan en el funcionamiento normal de las defensas.', 'El magnesio participa en la función normal de los músculos.'],
+    uso: DIA, ojo: 'Contiene vitamina K: si toma anticoagulantes, consulte primero con su médico.'},
+  collagen: {que: 'Un dispositivo transdérmico para acompañar su rutina de cuidado personal.',
+    para: ['Quiere cuidar su piel, su cabello y sus uñas.', 'Busca complementar su rutina de belleza.', 'Se cansó de los polvos y las bebidas de colágeno.'],
+    comp: ['Colágeno hidrolizado', 'Queratina hidrolizada', 'Extracto de algas marinas', 'Vitamina E', 'Miel de acacia', 'Coenzima Q10'],
+    ben: ['El colágeno es la proteína más abundante de la piel.', 'La queratina es la proteína que forma el cabello y las uñas.', 'La vitamina E es un antioxidante.'],
+    uso: DIA},
+  glutanad: {que: 'Una lámina oral que se deshace en la boca. Es el único del portafolio que no se aplica sobre la piel.',
+    para: ['Quiere cuidarse pensando en los próximos años.', 'Busca algo práctico para la oficina o los viajes.', 'No quiere pastillas ni polvos.'],
+    comp: ['NMN (precursor de NAD+)', 'Glutatión', 'Quercetina', 'Astaxantina', 'Vitamina A', 'Vitamina D3', 'Vitamina B12', 'Vitamina B6'],
+    ben: ['El NAD+ está en todas las células y participa en la producción de energía.', 'El glutatión y la astaxantina son antioxidantes.', 'Las vitaminas B6 y B12 participan en la producción normal de energía.'],
+    uso: 'De 1 a 2 láminas al día, sobre la lengua o debajo de ella, hasta que se disuelvan. No necesita agua.', ojo: 'Contiene vitamina A: no se recomienda durante el embarazo.', un: 'láminas orales'},
+  ladies: {que: 'Un dispositivo transdérmico pensado para el bienestar de la mujer.',
+    para: ['Quiere dedicarse un momento de cuidado personal.', 'Está en una etapa de cambios y busca sentirse bien.', 'Prefiere algo discreto y fácil de usar.'],
+    comp: ['Omega-3', 'L-arginina', 'Zinc', 'Jengibre', 'Ginseng', 'Dioscorea bulbífera', 'Trébol rojo', 'Lady Perox'],
+    ben: ['El ginseng se usa tradicionalmente para la vitalidad.', 'El trébol rojo es fuente natural de isoflavonas.', 'El zinc participa en el funcionamiento normal de las defensas.'],
+    uso: DIA, ojo: 'Contiene trébol rojo (isoflavonas): si tiene o ha tenido una condición hormonal, consulte primero con su médico.'},
+  gentleman: {que: 'Un dispositivo transdérmico pensado para el bienestar del hombre.',
+    para: ['Quiere cuidar su vitalidad y su energía.', 'Tiene un ritmo exigente de trabajo o entrenamiento.', 'Prefiere algo discreto y fácil de usar.'],
+    comp: ['Omega-3', 'L-arginina', 'Zinc', 'Jengibre', 'Ginseng', 'Cornus officinalis', 'Maca', 'Eurycoma longifolia'],
+    ben: ['El zinc es un mineral esencial para el organismo.', 'La maca y el ginseng se usan tradicionalmente para la vitalidad.', 'Se aplica y sigue su día.'],
+    uso: DIA, ojo: 'Si toma medicamentos para el corazón o la presión, consulte primero con su médico.'}
+};
+const lista = a => '<ul>' + a.map(t => `<li>${t}</li>`).join('') + '</ul>';
+const ficha = (k, u) => { const d = FICHAS[k]; return `<p>${d.que}</p>
+<div><h3>Es para usted si…</h3>${lista(d.para)}</div>
+<div><h3>Componentes</h3><div class="comp">${d.comp.map(c => `<span>${c}</span>`).join('')}</div></div>
+<div><h3>Beneficios</h3>${lista(d.ben)}</div>
+<div class="datos"><div><h3>Presentación</h3>Paquete x${u} ${d.un || 'dispositivos'}</div><div><h3>Uso</h3>${d.uso}</div></div>
+<p class="ojo">${d.ojo ? d.ojo + ' ' : ''}Es un producto de bienestar, no un medicamento. Si está en embarazo o lactancia, toma medicamentos o tiene alguna alergia o condición médica, consulte antes con su médico.</p>`; };
 // Píxel de Meta: el mismo de la landing. No se envía qué producto mira cada persona.
 const PIXEL_ID = '2134792480532647';
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -220,23 +299,24 @@ let last = null;
 PRODUCTOS.forEach(([n, l, img, pu, pp, u]) => {
   const b = document.createElement('button');
   b.className = 'card';
-  b.innerHTML = `<img src="assets/productos/${img}.jpg" alt="${n}" loading="lazy"><div class="b"><strong style="font-size:17px">${n}</strong><span class="l">${l}</span><span style="font-size:14px;margin-top:6px">Desde <strong>${f(pu)}</strong> c/u</span><span style="font-size:14px;color:#8A6440;font-weight:600">Ver precio →</span></div>`;
+  b.innerHTML = `<img src="assets/productos/${img}.jpg" alt="${n}" loading="lazy"><div class="b"><strong style="font-size:17px">${n}</strong><span class="l">${l}</span><span style="font-size:14px;margin-top:6px">Desde <strong>${f(pu)}</strong> c/u</span><span style="font-size:14px;color:#8A6440;font-weight:600">Conocer más →</span></div>`;
   b.onclick = () => {
     last = b; fbq('track', 'ViewContent', {content_name: 'Producto'});
     $('mimg').src = `assets/productos/${img}.jpg`; $('mimg').alt = n;
-    $('mname').textContent = n; $('mline').textContent = l;
+    $('mname').textContent = n; $('mline').textContent = l; $('mficha').innerHTML = ficha(img, u);
+    $('mase').href = 'https://wa.me/573206617954?text=' + encodeURIComponent(`Hola, quiero una asesoría personalizada sobre ${n}.`);
     $('mpub').textContent = f(pu); $('mpubp').textContent = `por unidad · paquete x${u}: ${f(pp)}`;
     $('mbuy').href = 'https://wa.me/573206617954?text=' + encodeURIComponent(`Hola, me interesa ${n} a precio público.`);
-    modal.classList.add('on'); $('mclose').focus();
+    modal.classList.add('on'); document.body.style.overflow = 'hidden'; document.querySelector('.mbox').scrollTop = document.querySelector('.mbody').scrollTop = 0; $('mclose').focus();
   };
   grid.appendChild(b);
 });
-const close = () => { modal.classList.remove('on'); if (last) last.focus(); };
+const close = () => { modal.classList.remove('on'); document.body.style.overflow = ''; if (last) last.focus(); };
 $('mclose').onclick = close;
 modal.onclick = e => { if (e.target === modal) close(); };
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('on')) close(); });
 
-// VSL de la oportunidad: usa los mismos videos de la landing de socios (si se cambian allá, cambian aquí).
+// VSL de la oportunidad: usa los mismos videos de la landing de distribuidores (si se cambian allá, cambian aquí).
 const LANDING = '/socios/';
 const vsl = $('vsl'), playBtn = $('playBtn');
 const forma = matchMedia('(max-width: 759px), (orientation: portrait)').matches ? 'vertical' : 'horizontal';
