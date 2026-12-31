@@ -7,19 +7,24 @@
 <meta name="description" content="Dispositivos transdérmicos que se aplican sobre la piel, sin pastillas. Conózcalos y elija cómo empezar: como cliente o como socio.">
 <meta name="theme-color" content="#12332C">
 <link rel="icon" href="assets/icono.svg">
+<link rel="canonical" href="https://nextvitaly.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CO">
 <meta property="og:site_name" content="Next Vitaly">
-<meta property="og:url" content="https://jezmusico.github.io/nextvitaly/">
+<meta property="og:url" content="https://nextvitaly.com/">
 <meta property="og:title" content="Next Vitaly · Tecnología transdérmica">
 <meta property="og:description" content="Dispositivos transdérmicos que se aplican sobre la piel, sin pastillas. Conózcalos y elija el suyo.">
-<meta property="og:image" content="https://jezmusico.github.io/nextvitaly/assets/vista-previa.jpg">
+<meta property="og:image" content="https://nextvitaly.com/assets/vista-previa.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;1,500&display=swap">
+<link rel="preload" href="assets/fuentes/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fuentes/playfair.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/hero.jpg" as="image" fetchpriority="high">
 <style>
+@font-face{font-family:Montserrat;src:url(assets/fuentes/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url(assets/fuentes/playfair.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url(assets/fuentes/playfair-italica.woff2) format("woff2");font-weight:400 900;font-style:italic;font-display:swap}
 *{box-sizing:border-box}
 body{margin:0;background:#F5F0E6;font-family:Montserrat,sans-serif;color:#12332C}
 a{color:#12332C}
@@ -47,9 +52,8 @@ nav .links a.btn{padding:12px 20px;color:#12332C}
 .video{padding-top:72px;display:flex;flex-direction:column;gap:20px;align-items:center;text-align:center}
 .video h2{font-size:42px}
 .video video{width:100%;border-radius:24px;background:#12332C;box-shadow:0 18px 40px rgba(18,51,44,.2)}
-.vh{max-width:672px;aspect-ratio:16/9}
-.vv{display:none;max-width:294px;aspect-ratio:9/16}
-@media (max-width:759px){.vh{display:none}.vv{display:block}}
+.tdx{max-width:672px;aspect-ratio:16/9}
+@media (max-width:759px){.tdx{max-width:294px;aspect-ratio:9/16}}
 #productos{padding-top:88px;padding-bottom:88px;display:flex;flex-direction:column;gap:32px}
 .phead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px}
 .phead h2{font-size:42px}
@@ -126,8 +130,7 @@ footer .wrap{padding-top:32px;padding-bottom:32px}
 <section class="wrap video">
 <span class="eyebrow" style="color:#8A6440">42 segundos</span>
 <h2>¿Por qué <em class="d">transdérmico</em>?</h2>
-<video class="vh" src="assets/transdermico-horizontal.mp4" poster="assets/poster-horizontal.jpg" controls playsinline preload="metadata"></video>
-<video class="vv" src="assets/transdermico-vertical.mp4" poster="assets/poster-vertical.jpg" controls playsinline preload="metadata"></video>
+<video class="tdx" id="tdx" controls playsinline preload="none"></video>
 <a class="btn btn-dark" href="#productos" style="padding:14px 26px">Elija el suyo ↓</a>
 </section>
 
@@ -151,7 +154,7 @@ footer .wrap{padding-top:32px;padding-bottom:32px}
 <h2>Quienes ya lo <em class="d">usan</em></h2>
 <p style="margin:0;font-size:16px;line-height:1.6;color:#4A5A52">Conozca a personas que ya incluyeron los dispositivos transdérmicos en su rutina.</p>
 <p style="margin:0;font-size:13px;line-height:1.6;color:#5B6A62">Cada experiencia es personal y puede ser distinta a la suya.</p></div>
-<figure><video class="exp" src="assets/testimonios/jenny.mp4" poster="assets/testimonios/jenny.jpg" controls playsinline preload="none" aria-label="Video de Jenny Patricia, con subtítulos"></video>
+<figure><video class="exp" src="assets/testimonios/jenny.mp4" data-poster="assets/testimonios/jenny.jpg" controls playsinline preload="none" aria-label="Video de Jenny Patricia, con subtítulos"></video>
 <figcaption><strong style="color:#12332C">Jenny Patricia</strong><br>Distribuidora independiente</figcaption></figure>
 </section>
 
@@ -166,11 +169,11 @@ footer .wrap{padding-top:32px;padding-bottom:32px}
 <video id="vsl" playsinline preload="none"></video>
 <button class="play" id="playBtn" aria-label="Reproducir el video de la oportunidad"><i><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path fill="#12332C" d="M8 5v14l11-7z"/></svg></i><span>Toque para ver con sonido · 3 min</span></button>
 </div>
-<a class="btn btn-gold" id="aplicar" data-landing="#aplicar" href="https://jezmusico.github.io/socios-nextvitaly/#aplicar">Responder las 4 preguntas →</a>
+<a class="btn btn-gold" id="aplicar" data-landing="#aplicar" href="/socios/#aplicar">Responder las 4 preguntas →</a>
 </div>
 </div></section>
 
-<footer><div class="wrap">Next Vitaly es una marca de distribución independiente. Los dispositivos transdérmicos son productos de bienestar; no están destinados a diagnosticar, tratar ni prevenir enfermedades. Precios aproximados en pesos colombianos. <a href="https://jezmusico.github.io/socios-nextvitaly/privacidad.html" style="color:#E2B98C">Política de privacidad</a>.</div></footer>
+<footer><div class="wrap">Next Vitaly es una marca de distribución independiente. Los dispositivos transdérmicos son productos de bienestar; no están destinados a diagnosticar, tratar ni prevenir enfermedades. Precios aproximados en pesos colombianos. <a href="/socios/privacidad.html" style="color:#E2B98C">Política de privacidad</a>.</div></footer>
 
 <a class="wa" href="https://wa.me/573206617954" aria-label="Escribir por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9c-1-.5-2.3-1.8-2.8-2.8l.9-1-1-2z"/></svg></a>
 
@@ -186,7 +189,7 @@ footer .wrap{padding-top:32px;padding-bottom:32px}
 </div>
 <small style="color:#5B6A62">Valores aproximados en pesos: los compramos en dólares y cambian con la tasa del día.</small>
 <a class="btn btn-dark" id="mbuy" href="https://wa.me/573206617954">Comprar a precio público</a>
-<a class="btn btn-gold" data-landing="" href="https://jezmusico.github.io/socios-nextvitaly/">Conozca el precio socio →</a>
+<a class="btn btn-gold" data-landing="" href="/socios/">Conozca el precio socio →</a>
 </div>
 </div>
 </div>
@@ -234,18 +237,23 @@ modal.onclick = e => { if (e.target === modal) close(); };
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('on')) close(); });
 
 // VSL de la oportunidad: usa los mismos videos de la landing de socios (si se cambian allá, cambian aquí).
-const LANDING = 'https://jezmusico.github.io/socios-nextvitaly/';
+const LANDING = '/socios/';
 const vsl = $('vsl'), playBtn = $('playBtn');
 const forma = matchMedia('(max-width: 759px), (orientation: portrait)').matches ? 'vertical' : 'horizontal';
 $('player').className = 'player ' + forma[0];
-vsl.poster = LANDING + 'assets/poster-' + forma + '.jpg';
+vsl.dataset.poster = LANDING + 'assets/poster-' + forma + '.jpg';
 vsl.src = LANDING + 'assets/vsl-' + forma + '.mp4';
 playBtn.onclick = () => vsl.play();
+const tdx = $('tdx'), corte = matchMedia('(max-width: 759px)').matches ? 'vertical' : 'horizontal';
+tdx.src = 'assets/transdermico-' + corte + '.mp4'; tdx.dataset.poster = 'assets/poster-' + corte + '.jpg';
+// Las portadas de los videos se cargan solo cuando la persona se acerca a ellas.
+const ver = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.poster = e.target.dataset.poster; ver.unobserve(e.target); } }), {rootMargin: '500px'});
+document.querySelectorAll('video[data-poster]').forEach(v => ver.observe(v));
 vsl.onplay = () => {
   playBtn.style.display = 'none'; vsl.controls = true;
   document.querySelectorAll('video').forEach(v => { if (v !== vsl) v.pause(); });
 };
-document.querySelectorAll('.vh,.vv,.exp').forEach(v => v.addEventListener('play', () => document.querySelectorAll('video').forEach(o => { if (o !== v) o.pause(); })));
+document.querySelectorAll('.tdx,.exp').forEach(v => v.addEventListener('play', () => document.querySelectorAll('video').forEach(o => { if (o !== v) o.pause(); })));
 let vslVisto = false;
 vsl.ontimeupdate = () => { if (!vslVisto && vsl.currentTime >= 30) { vslVisto = true; fbq('trackCustom', 'VioVSL'); } };
 vsl.onended = () => $('aplicar').scrollIntoView({behavior: 'smooth', block: 'center'});
